@@ -48,7 +48,7 @@ void solve() {
     z3::context c;
     z3::solver s(c);
 
-    // Enable unsat core tracking to find conflicting lines
+   
     z3::params p(c);
     p.set("unsat_core", true);
     s.set(p);
